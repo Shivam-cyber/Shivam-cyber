@@ -9,8 +9,6 @@ Cybersecurity graduate (M.Tech CSE) focused on malware detection, fraud analysis
 
 ## Projects
 - [Web Application Vulnerability Assessment](https://github.com/Shivam-cyber/webapp-vulnerability-assessment)
-- [Network Traffic Attack Detector](https://github.com/Shivam-cyber/network-traffic-attack-detector) 
-- [Malware Family Classifier](https://github.com/Shivam-cyber/malware-family-classifier-shap) 
 
 ## Skills
 Python · C++ · Nmap · Burp Suite · Wireshark · Linux · Git
