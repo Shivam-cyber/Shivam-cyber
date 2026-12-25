@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Shivam 
 
-Cybersecurity graduate (M.Tech CSE) focused on malware detection, fraud analysis and application security.
+Cybersecurity graduate (M.Tech CSE) focused on malware detection, fraud analysis and web security.
 
 ## What I work on
 - AI-based malware detection with explainable ML (published paper)
